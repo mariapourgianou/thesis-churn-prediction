@@ -8,7 +8,8 @@
 |---|---|
 | Word | Το κείμενο της διπλωματικής |
 | `Classification.ipynb` | Ο κώδικας της ανάλυσης |
-| `XGBoost Optuna.ipynb` | Ο κώδικας της ανάλυσης |
+| `XGBoost Optuna.ipynb`| Ο κώδικας της ανάλυσης |
+| `Error Analysis.ipynb`| Ο κώδικας της ανάλυσης |
 | `data_dict.csv` | Λεξικό μεταβλητών |
 
 ## Δεδομένα
